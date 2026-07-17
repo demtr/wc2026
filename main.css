@@ -1,0 +1,80 @@
+body {
+    font-family: sans-serif;
+    background-color: green;
+}
+h1 {
+    color: gold;
+    text-align: center;
+}
+.ge {
+    display: flex;
+    flex-wrap: wrap;
+}
+.ge > div {
+    width:220px;
+    height: 100px;
+    background-color: darkblue;
+    color: wheat;
+    border: 2px solid blue;
+    margin: 5px;
+    padding: 5px 0;
+    text-align: center;
+    font-size: 12px ;
+    font-weight: bold;
+    border-radius: 8px;
+}
+.ge div table, table.third-place {
+    width: 100%;
+    background-color: beige;
+    border-collapse: collapse;
+    margin-top: 2px;
+    border-radius: 8px;
+    /* table-layout: fixed; принуждает таблицу не быть шире контейнера */
+}
+table.third-place {
+    width: 400px;
+}
+table.third-place thead,
+.ge div table tr:first-child{
+    background-color: white;
+}
+table.third-place td{
+    text-align: center;
+}
+table.third-place thead td{
+    font-weight: bold;
+}
+table.third-place tbody td:nth-child(2){
+    text-align: left;
+}
+.ge div table th{
+    font-weight: bold;
+    color: blue;
+}
+.ge div table td{
+    font-weight: initial;
+    padding: 2px 3px;
+    white-space: nowrap; /* не переносить слова */
+    color:black;
+    text-overflow: ellipsis;
+}
+.ge div table td:first-child{
+    width: 100px;
+    text-align: left;
+}
+table.third-place tr td:first-child{
+    padding: 0 6px 0 2px;
+    text-align: right;
+    width: 30px;
+}
+tr.good-place {
+    background-color: aquamarine;
+}
+tr.bad-place {
+    background-color: rosybrown;
+}
+div.matches, div.matches table {
+    color:blueviolet;
+    background-color: beige;
+    width: 700px;
+}
