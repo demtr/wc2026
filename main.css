@@ -78,3 +78,14 @@ div.matches, div.matches table {
     background-color: beige;
     width: 700px;
 }
+.champion {
+    color:red; 
+    letter-spacing: 4px;
+    background-color: white; 
+    max-width: 900px; 
+    font-size: 3em; 
+    margin: 20px; 
+    padding:10px; 
+    border: 3px red solid; 
+    border-radius: 10px;
+}
